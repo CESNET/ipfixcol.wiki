@@ -13,3 +13,5 @@ IPFIXcol is a flexible IPFIX flow data collector designed to be easily extensibl
 ##Plugins
 
 IPFIXcol uses input, intermediate and storage plugins. These plugins can be used to extend the functionality of the collector, e.g. convert data formats, compute statistics, detect anomalies.
+
+For more information about writing plugins for IPFIXcol please refer to the [guide](../How-to-write-IPFIXcol-plugins)
