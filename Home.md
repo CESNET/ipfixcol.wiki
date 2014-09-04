@@ -1,10 +1,10 @@
 # Welcome to IPFIXcol's wiki
 
-IPFIXcol framework consists of:
+[IPFIXcol framework](https://github.com/CESNET/ipfixcol#ipfixcol-framework) consists of:
 
-*  IPFIXcol
-*  input, intermediate and storage plugins for collector
-*  tools for data processing etc.
+*  [IPFIXcol](https://github.com/CESNET/ipfixcol/tree/master/base#what)
+*  [input](https://github.com/CESNET/ipfixcol/tree/master/base#input), [intermediate](https://github.com/CESNET/ipfixcol/tree/master/base#inter) and [storage](https://github.com/CESNET/ipfixcol/tree/master/base#storage) plugins for the collector
+*  [tools](https://github.com/CESNET/ipfixcol#extools) for data processing etc.
 
 ##IPFIXcol
 
@@ -12,4 +12,4 @@ IPFIXcol is a flexible IPFIX flow data collector designed to be easily extensibl
 
 ##Plugins
 
-IPFIXcol uses input, intermediate and storage plugins.
+IPFIXcol uses input, intermediate and storage plugins. These plugins can be used to extend the functionality of the collector, e.g. convert data formats, compute statistics, detect anomalies.
