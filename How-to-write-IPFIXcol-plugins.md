@@ -43,7 +43,7 @@ to close plugin (free allocated memory etc.)
 
 
 ```c
-int process_message(void *config, void *message);
+int intermediate_process_message(void *config, void *message);
 ```
 to process one IPFIX packet. At the end of processing, one of these functions should be called:
 
