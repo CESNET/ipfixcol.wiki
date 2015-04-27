@@ -92,6 +92,12 @@ to close plugin (free allocated memory etc.).
 
 You can look into `dummy` plugin of each type. It is typically the simplest implementation of that type of plugin.
 
+Remember, that each plugin must use following definition to declare for which version of IPFIXcol API it was compiled.
+```
+/* API version constant */
+IPFIXCOL_API_VERSION;
+```
+
 ##Using plugin
 
 To use plugin, it must be added into IPFIXcol's internal configuration. You can use tool `ipfixconf` and specify plugin's type, name, thread name and path to shared object (.so) file.
