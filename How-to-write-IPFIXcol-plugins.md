@@ -1,8 +1,8 @@
-##Writing plugins
+## Writing plugins
 
 There are 3 types of plugins that can be used by IPFIXcol. Collector provides simple API to each of them.
 
-###Input plugins
+### Input plugins
 
 Input plugins pass data to the ipfixcol in a form of the IPFIX packet. The source of data is completely independent and any needed parsing or transformation to the IPFIX packet format is up to the input plugin. Generally we distinguish two kinds of sources - network and file. Together with the data also an information about data source is passed.
 
@@ -24,7 +24,7 @@ int input_close(void **conf);
 ```
 to close plugin (free allocated memory etc.).
 
-###Intermediate plugins
+### Intermediate plugins
 
 Intermediate plugins processes IPFIX packets before it is passed to Output Manager and storage plugins. They can read packet and count statistics, modify some fields, drop packets etc.
 
@@ -62,7 +62,7 @@ int drop_message(void *config, struct ipfix_message *message);
 to drop IPFIX packet.
 
 
-###Storage plugins
+### Storage plugins
 
 These functions specifies a communication interface between ipficol core, namely a data manager handling specific Observation Domain ID, and storage plugins.
 
@@ -88,7 +88,7 @@ int storage_close (void **config);
 ```
 to close plugin (free allocated memory etc.).
 
-##Examples
+## Examples
 
 You can look into `dummy` plugin of each type. It is typically the simplest implementation of that type of plugin.
 
@@ -98,7 +98,7 @@ Remember, that each plugin must use following definition to declare for which ve
 IPFIXCOL_API_VERSION;
 ```
 
-##Using plugin
+## Using plugin
 
 To use plugin, it must be added into IPFIXcol's internal configuration. You can use tool `ipfixconf` and specify plugin's type, name, thread name and path to shared object (.so) file.
 
